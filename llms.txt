@@ -1,6 +1,6 @@
 # Kronos Fusion Energy — /technical
 
-> 1007 pages. Design-and-simulation stage; open, no economics.
+> 1007 pages. Pre-construction (construction begins Q2 2027); open, no economics.
 
 - [AC Loss](https://kronosfusionenergy.com/technical/ac-loss.html): Heat generated in superconductors by changing fields or currents.
 - [Acceptance Testing](https://kronosfusionenergy.com/technical/acceptance-testing.html): Proving each component meets spec before it goes into the machine.
